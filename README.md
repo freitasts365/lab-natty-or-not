@@ -20,13 +20,16 @@ Olá pessoal, Venilton da DIO aqui! Inspirado na hype _"Natty or Not"_ do fisicu
 ### Template
 
 ```markdown
-# Título do Projeto Extremamente Aesthetic ;)
+# 🐝 APIS SMART HIVE  
+### Colmeia inteligente para abelhas Apis mellifera com IoT, IA, Flow Hive automatizado e controle ambiental
 
 ## 📒 Descrição
-Breve descrição do seu projeto
+Este projeto tem como objetivo construir uma colmeia realmente inteligente, pensando sempre no bem estar das abelhas. Aqui unimos apicultura prática, sensores, automação, IA local e impressão 3D para criar uma solução completa que ajuda o apicultor a monitorar a colmeia sem interferir no seu funcionamento natural.
 
 ## 🤖 Tecnologias Utilizadas
-Liste as IAs Generativas e outras ferramentas usadas
+ChatGPT 5.1 (Thinking model) - Criação do projeto utilizando multiplos papeis
+Midjouney 
+hyperwriteai
 
 ## 🧐 Processo de Criação
 Descreva como você criou o conteúdo
